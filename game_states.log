@@ -1,0 +1,64 @@
+déc. 17, 2025 1:34:05 PM designproject.states.GameStateContext <init>
+INFO: Initialisation: État Menu
+déc. 17, 2025 1:34:05 PM designproject.states.GameStateContext <init>
+INFO: Initialisation: État Menu
+déc. 17, 2025 1:34:11 PM designproject.states.GameStateContext setState
+INFO: Changement d'état vers: PlayingState
+déc. 17, 2025 1:34:26 PM designproject.states.GameStateContext <init>
+INFO: Initialisation: État Menu
+déc. 17, 2025 1:34:26 PM designproject.states.GameStateContext <init>
+INFO: Initialisation: État Menu
+déc. 17, 2025 1:34:38 PM designproject.states.GameStateContext setState
+INFO: Changement d'état vers: PlayingState
+déc. 17, 2025 1:35:20 PM designproject.states.GameStateContext <init>
+INFO: Initialisation: État Menu
+déc. 17, 2025 1:35:20 PM designproject.states.GameStateContext <init>
+INFO: Initialisation: État Menu
+déc. 17, 2025 1:45:08 PM designproject.states.GameStateContext <init>
+INFO: Initialisation: État Menu
+déc. 17, 2025 1:45:08 PM designproject.states.GameStateContext <init>
+INFO: Initialisation: État Menu
+déc. 17, 2025 2:48:21 PM designproject.states.GameStateContext <init>
+INFO: Initialisation: État Menu
+déc. 17, 2025 2:48:21 PM designproject.states.GameStateContext <init>
+INFO: Initialisation: État Menu
+déc. 17, 2025 2:52:36 PM designproject.states.GameStateContext <init>
+INFO: Initialisation: État Menu
+déc. 18, 2025 1:45:24 PM designproject.states.GameStateContext <init>
+INFO: Initialisation: État Menu
+déc. 18, 2025 2:11:16 PM designproject.states.GameStateContext <init>
+INFO: Initialisation: État Menu
+déc. 18, 2025 2:16:14 PM designproject.states.GameStateContext <init>
+INFO: Initialisation: État Menu
+déc. 18, 2025 2:16:16 PM designproject.states.GameStateContext setState
+INFO: Changement d'état vers: PlayingState
+déc. 18, 2025 2:16:32 PM designproject.states.GameStateContext setState
+INFO: Changement d'état vers: PausedState
+déc. 18, 2025 2:16:35 PM designproject.states.GameStateContext setState
+INFO: Changement d'état vers: PlayingState
+déc. 18, 2025 2:16:38 PM designproject.states.GameStateContext <init>
+INFO: Initialisation: État Menu
+déc. 18, 2025 2:33:30 PM designproject.states.GameStateContext <init>
+INFO: Initialisation: État Menu
+déc. 18, 2025 2:33:36 PM designproject.states.GameStateContext setState
+INFO: Changement d'état vers: PlayingState
+déc. 18, 2025 2:35:26 PM designproject.states.GameStateContext <init>
+INFO: Initialisation: État Menu
+déc. 18, 2025 2:35:27 PM designproject.states.GameStateContext setState
+INFO: Changement d'état vers: PlayingState
+déc. 18, 2025 2:49:39 PM designproject.states.GameStateContext <init>
+INFOS: Initialisation: État Menu
+déc. 18, 2025 2:49:43 PM designproject.states.GameStateContext setState
+INFOS: Changement d'état vers: PlayingState
+déc. 18, 2025 2:52:10 PM designproject.states.GameStateContext <init>
+INFOS: Initialisation: État Menu
+déc. 18, 2025 2:52:12 PM designproject.states.GameStateContext setState
+INFOS: Changement d'état vers: PlayingState
+déc. 18, 2025 2:54:41 PM designproject.states.GameStateContext <init>
+INFOS: Initialisation: État Menu
+déc. 18, 2025 2:54:56 PM designproject.states.GameStateContext setState
+INFOS: Changement d'état vers: PlayingState
+déc. 18, 2025 2:55:26 PM designproject.states.GameStateContext <init>
+INFOS: Initialisation: État Menu
+déc. 18, 2025 2:55:28 PM designproject.states.GameStateContext setState
+INFOS: Changement d'état vers: PlayingState

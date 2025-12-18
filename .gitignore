@@ -1,0 +1,7 @@
+/build/
+/nbproject/private/
+
+# Log files
+*.log
+*.log.*
+*.lck
